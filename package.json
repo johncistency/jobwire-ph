@@ -1,0 +1,12 @@
+{
+  "name": "jobwire-ph",
+  "version": "1.0.0",
+  "description": "Build your own OnlineJobs.ph job alerts for Telegram.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build": "node bundle.cjs",
+    "test": "node bundle.cjs && node --test e2e.cjs web.test.cjs"
+  },
+  "engines": { "node": ">=22" }
+}
