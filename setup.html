@@ -353,7 +353,7 @@
 <div class="note">The script contains your filters and names. It has no credentials. Downloading it does not connect accounts or start alerts.</div>
 <button class="wide light" id="simulate">Run local delivery test</button>
 <button class="wide btn primary" id="download">Download Apps Script <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></button><button class="wide light" id="copy">Copy script</button><small role="status" id="notice"></small>
-<details><summary>What happens next?</summary><p class="hint">Google and Telegram setup is manual. The script needs a private standalone Apps Script project, a connected bot and a private group. It starts with a silent baseline and checks every five minutes after setup.</p></details>
+<details><summary>What happens next?</summary><p class="hint">You set up Google and Telegram once, by hand: a private Apps Script project, your own Telegram bot and a private group. After that, alerts run on their own every five minutes. The first check only records current jobs, so you get alerts for jobs posted after setup. A guided one-click setup is in private testing.</p></details>
 <details><summary>Manage alerts after setup</summary>
 <p class="hint">In your own Apps Script project, select a function and click Run.</p>
 <p class="hint"><b>pauseAlerts</b> stops scheduled checks. <b>resumeAlerts</b> restores the schedule. Jobs posted during the pause may appear after you resume.</p>
